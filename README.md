@@ -21,3 +21,12 @@ Disk raporu ve sistem özeti Fedora tabanlı bir container içinde çalıştır�
     sudo docker build -t bash-automation .
     sudo docker run --rm bash-automation
 
+
+### Dockerfile Açıklaması
+
+- `FROM fedora:latest`: Temel imaj olarak Fedora kullanılır.
+- `RUN dnf install ...`: Betiklerin ihtiyaç duyduğu paketler kurulur.
+- `WORKDIR /app`: Çalışma dizini belirlenir.
+- `COPY *.sh ./`: Betikler imaja kopyalanır.
+- `RUN chmod +x *.sh`: Betiklere çalıştırma izni verilir.
+- `CMD`: Container başlayınca disk raporu ve sistem özeti çalışır.
