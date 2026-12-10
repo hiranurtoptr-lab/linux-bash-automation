@@ -1,5 +1,7 @@
 # Linux Bash Automation
 
+![CI](https://github.com/hiranurtoptr-lab/linux-bash-automation/actions/workflows/ci.yml/badge.svg)
+
 Linux (Fedora) ortamında sistem takibi, yedekleme, dosya organizasyonu, sistem temizliği ve otomatik paket kurulumu görevlerini otomatize etmek için yazılmış Bash betikleri.
 
 ## İçerik
