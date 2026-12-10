@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kodu indir
+        uses: actions/checkout@v6
+
+      - name: ShellCheck
+        run: shellcheck *.sh
+
+      - name: Docker imajını oluştur
+        run: docker build -t bash-automation .
+
+      - name: Container'ı çalıştır
+        run: docker run --rm bash-automation
