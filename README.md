@@ -13,3 +13,17 @@ Linux (Fedora) ortamında sistem takibi, yedekleme, dosya organizasyonu, sistem 
 ## Kullanım
     chmod +x *.sh
     ./disk_kontrol.sh
+
+## Docker ile Çalıştırma
+
+Disk raporu ve sistem özeti Fedora tabanlı bir container içinde çalıştırılabilir:
+
+    sudo docker build -t bash-automation .
+    sudo docker run --rm bash-automation
+
+## Docker ile Çalıştırma
+
+Disk raporu ve sistem özeti Fedora tabanlı bir container içinde çalıştırılabilir:
+
+    sudo docker build -t bash-automation .
+    sudo docker run --rm bash-automation
