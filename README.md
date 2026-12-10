@@ -21,9 +21,3 @@ Disk raporu ve sistem özeti Fedora tabanlı bir container içinde çalıştır�
     sudo docker build -t bash-automation .
     sudo docker run --rm bash-automation
 
-## Docker ile Çalıştırma
-
-Disk raporu ve sistem özeti Fedora tabanlı bir container içinde çalıştırılabilir:
-
-    sudo docker build -t bash-automation .
-    sudo docker run --rm bash-automation
